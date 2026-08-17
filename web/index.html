@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="./">
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Gestión de obras para Purple Quality Building and Maintenance.">
+
+  <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+
+  <title>Purple Quality App</title>
+  
+  <link rel="manifest" href="manifest.json">
+
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+<script>
+  window.addEventListener('load', function(ev) {
+    // Usamos el nuevo método 'load' recomendado por la terminal
+    _flutter.loader.load({
+      onEntrypointLoaded: async function(engineInitializer) {
+        const appRunner = await engineInitializer.initializeEngine({
+          renderer: "html", // Mantenemos esto para asegurar los iconos
+        });
+        await appRunner.runApp();
+      }
+    });
+  });
+</script>
+<script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "942653950136",
+    "project_id": "purple-quality-app",
+    "storage_bucket": "purple-quality-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:942653950136:android:33ca9794b089660b278c4d",
+        "android_client_info": {
+          "package_name": "com.mycompany.purplequality"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1O9fBlz170ECl1BkK24RlFcDt2mj_Xjo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:942653950136:android:97a413b39aa3ae5c278c4d",
+        "android_client_info": {
+          "package_name": "com.purplequality.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1O9fBlz170ECl1BkK24RlFcDt2mj_Xjo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
